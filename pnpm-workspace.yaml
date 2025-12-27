@@ -1,0 +1,72 @@
+catalogMode: prefer
+
+cleanupUnusedCatalogs: true
+
+enablePrePostScripts: true
+
+ignoreWorkspaceRootCheck: true
+
+publicHoistPattern:
+  - "*@rbxts*"
+
+shellEmulator: true
+trustPolicy: no-downgrade
+
+packages:
+  - "src/*"
+
+catalogs:
+  build:
+    rbxts-transform-debug: 2.2.0
+    rbxts-transform-env: 3.0.0
+    rbxts-transformer-flamework: 1.3.2
+    rbxts-transformer-jecs: 0.0.6
+    roblox-ts: 3.0.0
+  lint:
+    "@isentinel/eslint-config": 4.7.6
+    cspell: 9.4.0
+    eslint: 9.39.2
+    jiti: 2.6.1
+  prod:
+    "@flamework/core": 1.3.2
+    "@rbxts/charm": 0.10.0
+    "@rbxts/charm-sync": 0.3.0
+    "@rbxts/conch": 0.3.1
+    "@rbxts/conch-ui": 0.3.1
+    "@rbxts/jabby": 0.4.0
+    "@rbxts/jecs": 0.9.0
+    "@rbxts/jecs-addons": "github:CapedBojji/jecs-addons"
+    "@rbxts/jecs-utils": 1.3.0
+    "@rbxts/log": 0.6.3
+    "@rbxts/luau-polyfill": 1.1.3
+    "@rbxts/planck": 1.0.0
+    "@rbxts/planck-jabby": 1.0.0
+    "@rbxts/planck-runservice": 1.0.3
+    "@rbxts/react": 17.3.7-alpha.1
+    "@rbxts/react-charm": 0.3.0
+    "@rbxts/react-devtools-core": 17.3.7-alpha.1
+    "@rbxts/react-globals": 17.3.7-alpha.1
+    "@rbxts/react-roblox": 17.3.7-alpha.1
+    "@rbxts/replecs": 0.2.3
+    "@rbxts/services": 1.6.0
+    "@rbxts/signal": 1.1.1
+    "@rbxts/yetanothernet": 0.10.0-alpha.5
+  scripts:
+    rbxts-build: 2.4.3
+  types:
+    "@isentinel/tsconfig": 1.2.0
+    "@rbxts/compiler-types": 3.0.0-types.0
+    "@rbxts/types": 1.0.896
+    ts-plugin-sort-import-suggestions: 1.0.4
+    typescript: 5.5.3
+configDependencies:
+  "@pnpm/trusted-deps": 0.1.0+sha512-IERT0uXPBnSZGsCmoSuPzYNWhXWWnKkuc9q78KzLdmDWJhnrmvc7N4qaHJmaNKIusdCH2riO3iE34Osohj6n8w==
+
+onlyBuiltDependencies:
+  - esbuild
+  - oxc-resolver
+  - unrs-resolver
+
+onlyBuiltDependenciesFile: node_modules/.pnpm-config/@pnpm/trusted-deps/allow.json
+
+saveExact: true

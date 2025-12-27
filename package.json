@@ -1,0 +1,84 @@
+{
+	"name": "typescript",
+	"version": "1.0.0",
+	"description": "",
+	"keywords": [
+		"roblox",
+		"jecs",
+		"typescript"
+	],
+	"license": "ISC",
+	"author": "blackbojji",
+	"type": "module",
+	"main": "index.js",
+	"scripts": {
+		"dev:build": "rbxts-build build",
+		"dev:compile": "rbxts-build compile",
+		"dev:open": "rbxts-build open",
+		"dev:restart": "pnpm run dev:stop && pnpm run dev:start",
+		"dev:start": "rbxts-build start",
+		"dev:stop": "rbxts-build stop",
+		"dev:sync": "rbxts-build sync",
+		"dev:watch": "rbxts-build watch",
+		"lint": "eslint --cache",
+		"lint:fix": "eslint --cache --fix",
+		"spellcheck": "cspell src/**"
+	},
+	"dependencies": {
+		"@flamework/core": "catalog:prod",
+		"@rbxts/charm": "catalog:prod",
+		"@rbxts/charm-sync": "catalog:prod",
+		"@rbxts/conch": "catalog:prod",
+		"@rbxts/conch-ui": "catalog:prod",
+		"@rbxts/jabby": "catalog:prod",
+		"@rbxts/jecs": "catalog:prod",
+		"@rbxts/jecs-addons": "catalog:prod",
+		"@rbxts/jecs-utils": "catalog:prod",
+		"@rbxts/log": "catalog:prod",
+		"@rbxts/luau-polyfill": "catalog:prod",
+		"@rbxts/planck": "catalog:prod",
+		"@rbxts/planck-jabby": "catalog:prod",
+		"@rbxts/planck-runservice": "catalog:prod",
+		"@rbxts/react": "catalog:prod",
+		"@rbxts/react-charm": "catalog:prod",
+		"@rbxts/react-devtools-core": "catalog:prod",
+		"@rbxts/react-globals": "catalog:prod",
+		"@rbxts/react-roblox": "catalog:prod",
+		"@rbxts/replecs": "catalog:prod",
+		"@rbxts/services": "catalog:prod",
+		"@rbxts/signal": "catalog:prod",
+		"@rbxts/yetanothernet": "catalog:prod"
+	},
+	"devDependencies": {
+		"@isentinel/eslint-config": "catalog:lint",
+		"@isentinel/tsconfig": "catalog:types",
+		"@rbxts/compiler-types": "catalog:types",
+		"@rbxts/types": "catalog:types",
+		"cspell": "catalog:lint",
+		"eslint": "catalog:lint",
+		"jiti": "catalog:lint",
+		"rbxts-build": "catalog:scripts",
+		"rbxts-transform-debug": "catalog:build",
+		"rbxts-transform-env": "catalog:build",
+		"rbxts-transformer-flamework": "catalog:build",
+		"rbxts-transformer-jecs": "catalog:build",
+		"roblox-ts": "catalog:build",
+		"ts-plugin-sort-import-suggestions": "catalog:types",
+		"typescript": "catalog:types"
+	},
+	"packageManager": "pnpm@9.15.9",
+	"pnpm": {
+		"overrides": {
+			"@rbxts/jecs": "0.9.0"
+		}
+	},
+	"rbxts-build": {
+		"syncLocation": "src/types/services.d.ts",
+		"names": {
+			"build": "dev:build",
+			"compile": "dev:compile",
+			"open": "dev:open",
+			"watch": "dev:watch"
+		}
+	}
+}

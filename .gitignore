@@ -1,0 +1,30 @@
+# Node / package artifacts
+node_modules/
+*.tgz
+
+# Build outputs
+out/
+dist/
+sourcemap.json
+
+# Roblox-TS include/runtime
+include/
+
+# Logs, editor, OS
+.vscode/
+.DS_Store
+.idea/
+
+# Optional local env files
+.env
+.env.*
+node_modules/
+out/
+result/
+.direnv/
+.devenv/
+.DS_Store
+flamework.build
+/include
+.eslintcache
+game.rbxl
